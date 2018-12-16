@@ -32,7 +32,7 @@ const scripts = document.querySelectorAll("script[type='text/jsx']");
 console.info("scripts", scripts)
 Array.from(scripts).forEach((script) => {
 
-    const source = script.innerText;
+    const source = script.innerText.trim();
     console.debug("Processing source...", { source });
     const lines = source.split("\n");
     const initScript = [];
@@ -46,11 +46,15 @@ Array.from(scripts).forEach((script) => {
                 console.debug("Skipped line", { line });
                 continue;
             }
-            const indentAmount = /^(\s*)/.exec(line)[1].length;
-            indent = new RegExp("^\\s{" + indentAmount + "}|\\s*$", "g");
-            console.debug("Initialized indent", { indent });
         }
-        const unindentedLine = line.replace(indent, "");
+        if (!indent) {
+            const indentAmount = /^(\s*)/.exec(line)[1].length;
+            if (indentAmount > 0) {
+                indent = new RegExp("^\\s{" + indentAmount + "}|\\s*$", "g");
+                console.debug("Initialized indent", { indent });
+            }
+        }
+        const unindentedLine = indent ? line.replace(indent, "") : line;
         console.debug("Processing line", { indent, line, unindentedLine });
         all.push(unindentedLine);
         if (component.length > 0 || line.match(/^\s*</)) {
