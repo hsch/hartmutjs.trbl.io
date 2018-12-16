@@ -1,0 +1,12 @@
+image: node:8
+pipelines:
+  branches:
+    master:
+      - step:
+          name: Build and deploy
+          deployment: production
+          script:
+            - yarn install
+            - yarn build
+            - npm install -g netlify-cli
+            - netlify deploy --prod --dir=build

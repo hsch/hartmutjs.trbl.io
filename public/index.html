@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <link rel="stylesheet"
+          href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css"
+          integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO"
+          crossorigin="anonymous">
+    <link rel="stylesheet"
+          href="overrides.css">
+
+    <title>hartmut.js - React components and layouts inspired by Douglas Bowman's Photo Gallery Templates</title>
+</head>
+<body>
+    <div class="container">
+        <h1 class="mt-5">hartmut.js</h1>
+        <h2 >Introduction</h2>
+            <p>
+                <code>hartmut.js</code> is a library of React components that implements the major design elements
+                used on <a href="https://www.hartmutschnepel.de/">www.hartmutschnepel.de</a>. Based on a
+
+            <p>In its original implementation of 2014, the gallery on <a href="https://www.hartmutschnepel.de/">www.hartmutschnepel.de</a>
+                was running on PHP-based <a href="https://www.zenphoto.org/">Zenphoto</a>
+                and a theme based on <a href="http://stopdesign.com/templates/photos/">Photo Gallery Templates by Douglas Bowman</a> of Stopdesign.</p>
+            <p>In 2018, we decided to fully relaunch the website </p>
+
+        <p>This library is made available under the
+            <a href="https://creativecommons.org/licenses/by-nc-sa/2.5/">CC BY-NC-SA 2.5</a> license.</p>
+
+        <h2>Getting started</h2>
+
+        <pre><code class="language-bash">yarn add @trbl.io/hartmut</code></pre>
+
+        <div id="demos">
+
+            <h2>Components</h2>
+
+            <h3>Navigation</h3>
+
+            <div id="demo-navbar" class="example">
+                <style>
+                    #demo-navbar .body {
+                        height: 150px;
+                    }
+                </style>
+                <div>
+                    <script type="text/jsx">
+                        import { NavBar, Link } from "@trbl.io/hartmut";
+                        <NavBar>
+                            <Link href="/">My Site</Link>
+                            <Link href="/album">The Album</Link>
+                            <Link>The Photo</Link>
+                        </NavBar>
+                    </script>
+                </div>
+            </div>
+
+            <h3>Title</h3>
+            <div id="demo-title" class="example">
+                <div>
+                    <script type="text/jsx">
+                        import { Title } from "@trbl.io/hartmut";
+                        <Title>My Photo Gallery</Title>
+                    </script>
+                </div>
+            </div>
+
+            <h3>Panel</h3>
+            <div id="demo-panel" class="example">
+                <style>
+                    #demo-panel .body {
+                        padding-right: 24px;
+                        padding-left: 24px;
+                    }
+                </style>
+                <div>
+                    <script type="text/jsx">
+                        import { Panel } from "@trbl.io/hartmut";
+                        <Panel>
+                            <h1>Lorem ipsum</h1>
+                            <p>
+                                Lorem ipsum dolor sit amet consectetur adipiscing elit, pharetra scelerisque nascetur tempor
+                                praesent sagittis tortor, faucibus vel cursus facilisis rhoncus euismod. Hac rhoncus nulla
+                                nibh sociis cubilia magnis cursus condimentum facilisis tincidunt lectus, sollicitudin
+                                maecenas malesuada nisi scelerisque imperdiet turpis risus parturient egestas, ultrices
+                                sapien porttitor quisque habitasse non curabitur dignissim massa donec. Blandit taciti justo
+                                penatibus ligula lacinia erat suscipit potenti tortor, fringilla fames vitae malesuada massa
+                                nibh fermentum libero, dignissim rutrum curae eu montes condimentum feugiat habitant.
+                            </p>
+                            <p class="disclaimer">
+                                Posuere ridiculus euismod facilisi ligula turpis, sem potenti bibendum libero urna aliquam,
+                                et nec sociosqu elementum. Nostra odio ligula convallis cursus fringilla at in, quam donec
+                                cras eleifend hendrerit ante pretium vestibulum, vulputate nisi taciti porttitor proin sed.
+                                Netus pretium venenatis mollis massa duis sollicitudin vulputate proin, placerat leo class
+                                et turpis nam curabitur.
+                            </p>
+                        </Panel>
+                    </script>
+                </div>
+            </div>
+
+
+            <h3>Photo</h3>
+            <div id="demo-photo" class="example">
+                <style>
+                    #demo-photo .body {
+                        padding: 24px;
+                    }
+                </style>
+                <div>
+                    <script type="text/jsx">
+                        import { Photo } from "@trbl.io/hartmut";
+                        <Photo src="https://via.placeholder.com/320x200.png"
+                               width="320" height="200"
+                               title="Placeholder by placeholder.com" />
+                    </script>
+                </div>
+            </div>
+
+            <h3>Photo with link</h3>
+            <div id="demo-photo-link" class="example">
+                <style>
+                    #demo-photo-link .body {
+                        padding: 24px;
+                    }
+                </style>
+                <div>
+                    <script type="text/jsx">
+                        import { Photo } from "@trbl.io/hartmut";
+                        <Photo src="https://via.placeholder.com/100x100.png"
+                                   width="100" height="100"
+                                   title="Placeholder by placeholder.com"
+                                   href="https://www.placeholder.com" />
+                    </script>
+                </div>
+            </div>
+
+            <h3>Photo with link and description</h3>
+            <div id="demo-album-link" class="example">
+                <style>
+                    #demo-album-link .body {
+                        padding: 24px;
+                    }
+                </style>
+                <div>
+                    <script type="text/jsx">
+                        import { Photo } from "@trbl.io/hartmut";
+                        <div style={{ width: 240 }}>
+                            <Photo src="https://via.placeholder.com/240x100.png"
+                                   width="240" height="100"
+                                   title="Placeholder by placeholder.com"
+                                   href="https://www.placeholder.com">
+                                <div>
+                                    <Link href="https://www.placeholder.com">Placeholder by placeholder.com</Link>
+                                </div>
+                                <div>
+                                    Lorem ipsum dolor sit amet consectetur adipiscing elit, pharetra scelerisque nascetur tempor
+                                    praesent sagittis tortor, faucibus vel cursus facilisis rhoncus euismod.
+                                </div>
+                                <div>
+                                    Hac rhoncus nulla nibh sociis cubilia magnis cursus condimentum facilisis tincidunt lectus,
+                                    sollicitudin maecenas malesuada nisi scelerisque imperdiet turpis risus parturient egestas,
+                                    ultrices sapien porttitor quisque habitasse non curabitur dignissim massa donec.
+                                </div>
+                            </Photo>
+                        </div>
+                    </script>
+                </div>
+            </div>
+
+
+            <h3>Footer</h3>
+            <div id="demo-footer" class="example">
+                <div>
+                    <script type="text/jsx">
+                        import { Footer } from "@trbl.io/hartmut";
+                        <Footer>
+                            Built with ❤ in Sydney<br />
+                            <a href="https://hartmutjs.trbl.io">hartmut.js</a> is based
+                            on <a href="http://stopdesign.com/templates/photos/">Stopdesign</a>
+                        </Footer>
+                    </script>
+                </div>
+            </div>
+
+
+        </div>
+
+    </div>
+</body>
+</html>

@@ -1,0 +1,44 @@
+pre {
+    color: black;
+    background: rgb(245, 242, 240) none repeat scroll 0% 0%;
+    text-shadow: white 0px 1px;
+    font-family: Consolas, Monaco, "Andale Mono", "Ubuntu Mono", monospace;
+    text-align: left;
+    white-space: pre;
+    word-spacing: normal;
+    word-break: normal;
+    overflow-wrap: normal;
+    line-height: 1.5;
+    -moz-tab-size: 4;
+    hyphens: none;
+    padding: 1em;
+    margin: 0.5em 0px;
+    overflow: auto;
+}
+
+code {
+    color: black;
+    background: rgba(0, 0, 0, 0) none repeat scroll 0% 0%;
+    text-shadow: white 0px 1px;
+    font-family: Consolas, Monaco, "Andale Mono", "Ubuntu Mono", monospace;
+    text-align: left;
+    white-space: pre;
+    word-spacing: normal;
+    word-break: normal;
+    overflow-wrap: normal;
+    line-height: 1.5;
+    -moz-tab-size: 4;
+    hyphens: none;
+}
+
+.body {
+    overflow: hidden;
+}
+
+.navbar {
+    display: block;
+}
+
+#demos {
+    display: none;
+}
