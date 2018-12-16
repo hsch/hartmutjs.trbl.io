@@ -8,29 +8,29 @@
     background-color: #ddd;
 }
 
-p:first-child {
+.body p:first-child {
     margin-top: 0 !important;
 }
 
-p:last-child {
+.body p:last-child {
     margin-bottom: 0 !important;
 }
 
-a {
+.body a {
     color: #258;
     text-decoration: none;
     border-bottom-style: dotted;
     border-width: 1px;
 }
 
-a:hover {
+.body a:hover {
     color: #933;
     border-color: #933;
     text-decoration: none;
     border-bottom-style: solid;
 }
 
-.navbar {
+.body .navbar {
     background: #000;
     top: 0;
     /*border-bottom: 2px solid #555;*/
@@ -44,22 +44,21 @@ a:hover {
     box-shadow: 0px -64px 128px 64px rgba(0, 0, 0 , 0.5);
 }
 
-.navbar a {
+.body .navbar a {
     color: #fff;
     border-color: #fff;
 }
 
-.navbar a:hover {
+.body .navbar a:hover {
 }
 
-.navbar span {
+.body .navbar span {
     overflow: hidden;
     text-overflow: ellipsis;
 }
 
 
-
-#footer {
+.body #footer {
     text-align: center;
     margin-top: 32px;
     margin-bottom: 8px;
@@ -75,14 +74,14 @@ a:hover {
     margin-bottom: 16px;
 }
 
-h1.title {
+.body h1.title {
     text-align: center;
     text-transform: uppercase;
     letter-spacing: .15em;
 }
 
 
-.panel {
+.body .panel {
     background: #eee;
     position: relative;
     margin-left: -20px;
@@ -91,7 +90,7 @@ h1.title {
     margin-bottom: 32px;
 }
 
-.panel-slides {
+.body .panel-slides {
     text-align: center;
     position: absolute;
     margin-top: -10px;
@@ -99,17 +98,17 @@ h1.title {
     left: 50%;
 }
 
-.panel-content {
+.body .panel-content {
     padding: 20px;
 }
 
 
-.disclaimer {
+.body .disclaimer {
     color: #888;
 }
 
 
-img.with-border {
+.body img.with-border {
     border: 4px solid white;
     margin: -4px;
     border-radius: 1px;
@@ -117,18 +116,18 @@ img.with-border {
     background-color: #666;
 }
 
-.album-link>div {
+.body .album-link>div {
     width: 100%;
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
 }
 
-.album-link div a {
+.body .album-link div a {
     font-weight: bold;
     border: none;
 }
 
-.album-link div:first-of-type {
+.body .album-link div:first-of-type {
     margin-top: 1em;
 }
