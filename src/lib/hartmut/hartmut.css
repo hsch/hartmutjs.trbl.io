@@ -1,4 +1,4 @@
-.body {
+.hartmut {
     margin: 0;
     padding: 0;
     color: #333;
@@ -8,29 +8,29 @@
     background-color: #ddd;
 }
 
-.body p:first-child {
+.hartmut p:first-child {
     margin-top: 0 !important;
 }
 
-.body p:last-child {
+.hartmut p:last-child {
     margin-bottom: 0 !important;
 }
 
-.body a {
+.hartmut a {
     color: #258;
     text-decoration: none;
     border-bottom-style: dotted;
     border-width: 1px;
 }
 
-.body a:hover {
+.hartmut a:hover {
     color: #933;
     border-color: #933;
     text-decoration: none;
     border-bottom-style: solid;
 }
 
-.body .navbar {
+.hartmut .navbar {
     background: #000;
     top: 0;
     /*border-bottom: 2px solid #555;*/
@@ -44,21 +44,21 @@
     box-shadow: 0px -64px 128px 64px rgba(0, 0, 0 , 0.5);
 }
 
-.body .navbar a {
+.hartmut .navbar a {
     color: #fff;
     border-color: #fff;
 }
 
-.body .navbar a:hover {
+.hartmut .navbar a:hover {
 }
 
-.body .navbar span {
+.hartmut .navbar span {
     overflow: hidden;
     text-overflow: ellipsis;
 }
 
 
-.body #footer {
+.hartmut #footer {
     text-align: center;
     margin-top: 32px;
     margin-bottom: 8px;
@@ -68,20 +68,20 @@
 
 
 
-.body h1 {
+.hartmut h1 {
     font: 22px "Gill Sans", "Trebuchet MS", Verdana, Sans-serif;
     margin-top: 8px;
     margin-bottom: 16px;
 }
 
-.body h1.title {
+.hartmut h1.title {
     text-align: center;
     text-transform: uppercase;
     letter-spacing: .15em;
 }
 
 
-.body .panel {
+.hartmut .panel {
     background: #eee;
     position: relative;
     margin-left: -20px;
@@ -90,7 +90,7 @@
     margin-bottom: 32px;
 }
 
-.body .panel-slides {
+.hartmut .panel-slides {
     text-align: center;
     position: absolute;
     margin-top: -10px;
@@ -98,17 +98,17 @@
     left: 50%;
 }
 
-.body .panel-content {
+.hartmut .panel-content {
     padding: 20px;
 }
 
 
-.body .disclaimer {
+.hartmut .disclaimer {
     color: #888;
 }
 
 
-.body img.with-border {
+.hartmut img.with-border {
     border: 4px solid white;
     margin: -4px;
     border-radius: 1px;
@@ -116,18 +116,18 @@
     background-color: #666;
 }
 
-.body .album-link>div {
+.hartmut .album-link>div {
     width: 100%;
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
 }
 
-.body .album-link div a {
+.hartmut .album-link div a {
     font-weight: bold;
     border: none;
 }
 
-.body .album-link div:first-of-type {
+.hartmut .album-link div:first-of-type {
     margin-top: 1em;
 }

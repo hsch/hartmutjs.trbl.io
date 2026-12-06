@@ -1,5 +1,4 @@
 .idea
-.netlify
-build
 node_modules
-src/hartmut
+dist
+*.local
