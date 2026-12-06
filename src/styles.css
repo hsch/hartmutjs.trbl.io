@@ -60,6 +60,28 @@ a:hover {
   color: var(--accent-hover);
 }
 
+/*
+ * hartmut.css styles every link on the page, not just those inside ".body".
+ * Undo that for the site itself; the previews keep the library's look.
+ */
+a:not(.body a) {
+  border-bottom: 0;
+  text-decoration: underline;
+}
+
+.site-header a,
+.brand,
+.example h3 a {
+  text-decoration: none !important;
+}
+
+code:not(pre code) {
+  padding: 0.1em 0.35em;
+  font: 0.875em var(--mono);
+  background: color-mix(in srgb, var(--text) 7%, transparent);
+  border-radius: 4px;
+}
+
 .container {
   width: min(100% - 2.5rem, 52rem);
   margin-inline: auto;
@@ -177,6 +199,20 @@ section > h2 {
   border: 1px solid var(--border);
 }
 
+#getting-started h3 {
+  margin: 2rem 0 0;
+  font-size: 1.15rem;
+}
+
+.version-note {
+  margin-top: 2rem;
+  padding: 0.9rem 1.1rem;
+  font-size: 0.95rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
 .code-copy {
   position: absolute;
   top: 0.5rem;
@@ -232,8 +268,26 @@ section > h2 {
 }
 
 .example-preview {
+  position: relative;
   overflow: hidden;
   border-bottom: 1px solid var(--border);
+}
+
+.example-navigation {
+  position: absolute;
+  right: 0.5rem;
+  bottom: 0.5rem;
+  padding: 0.2rem 0.6rem;
+  font: 0.75rem var(--font);
+  color: #fff;
+  background: rgb(0 0 0 / 0.7);
+  border-radius: 6px;
+}
+
+.example-navigation code {
+  color: inherit;
+  background: none;
+  padding: 0;
 }
 
 .example-card .code pre {

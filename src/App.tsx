@@ -36,6 +36,7 @@ const examples: ComponentProps<typeof Example>[] = [
     description: "The gallery's heading.",
     demo: TitleDemo,
     source: titleSource,
+    previewStyle: { paddingBlock: 12 },
   },
   {
     id: "panel",
@@ -76,10 +77,35 @@ const examples: ComponentProps<typeof Example>[] = [
   },
 ];
 
-const dependencySnippet = `{
-  "dependencies": {
-    "@trbl.io/hartmut": "${REPO_URL}#experimental"
-  }
+const NPM_URL = "https://www.npmjs.com/package/@trbl.io/hartmut";
+
+const installSnippet = "npm install @trbl.io/hartmut";
+
+const usageSnippet = `import { NavBar, Link, Title } from "@trbl.io/hartmut";
+import "@trbl.io/hartmut/hartmut.css";
+
+export function Page() {
+  return (
+    <div className="body">
+      <NavBar>
+        <Link href="/">My Site</Link>
+        <Link>The Album</Link>
+      </NavBar>
+      <Title>The Album</Title>
+    </div>
+  );
+}`;
+
+const routerSnippet = `import { useNavigate } from "react-router";
+import { NavigationProvider } from "@trbl.io/hartmut";
+
+function App() {
+  const navigate = useNavigate();
+  return (
+    <NavigationProvider navigate={navigate}>
+      ...
+    </NavigationProvider>
+  );
 }`;
 
 export function App() {
@@ -115,12 +141,28 @@ export function App() {
         <section id="getting-started">
           <h2>Getting started</h2>
           <p>
-            hartmut.js is not published to npm while it is under heavy development. Add it as a
-            dependency straight from the <a href={REPO_URL}>Git repository</a>:
+            Install <a href={NPM_URL}>@trbl.io/hartmut</a> from npm:
           </p>
-          <CodeBlock code={dependencySnippet} language="json" />
+          <CodeBlock code={installSnippet} language="bash" />
           <p>
-            It is available under a <a href={LICENSE_URL}>CC BY-NC-SA 4.0</a> license.
+            It needs React 16.14 or later and a bundler that handles CSS and image imports, such
+            as Vite. The components are styled inside an element with the class{" "}
+            <code>body</code>, and <code>hartmut.css</code> sets up the base theme:
+          </p>
+          <CodeBlock code={usageSnippet} language="tsx" />
+
+          <h3>Navigation</h3>
+          <p>
+            <code>Link</code> and the arrow-key navigation in <code>PhotoView</code> do a full
+            page load by default. To navigate client-side instead, pass your router's navigate
+            function to <code>NavigationProvider</code>, for example with React Router:
+          </p>
+          <CodeBlock code={routerSnippet} language="tsx" />
+
+          <p className="version-note">
+            Every demo on this page runs on <code>@trbl.io/hartmut@{__HARTMUT_VERSION__}</code>{" "}
+            from npm. hartmut.js is available under a <a href={LICENSE_URL}>CC BY-NC-SA</a>{" "}
+            license; the source is on <a href={REPO_URL}>GitHub</a>.
           </p>
         </section>
 
