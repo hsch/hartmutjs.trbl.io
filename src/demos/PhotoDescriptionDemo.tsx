@@ -1,17 +1,18 @@
 import { Photo, Link } from "@trbl.io/hartmut";
+import coast from "./images/coast.svg";
 
 export default function PhotoDescriptionDemo() {
   return (
     <div style={{ width: 240 }}>
       <Photo
-        src="https://placehold.co/240x100/png"
+        src={coast}
         width={240}
         height={100}
-        title="Placeholder by placehold.co"
-        href="https://placehold.co"
+        title="The Coast"
+        href="/album/coast"
       >
         <div>
-          <Link href="https://placehold.co">Placeholder by placehold.co</Link>
+          <Link href="/album/coast">The Coast</Link>
         </div>
         <div>
           Lorem ipsum dolor sit amet consectetur adipiscing elit, pharetra scelerisque nascetur
