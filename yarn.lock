@@ -117,9 +117,11 @@
     lodash "^4.17.10"
     to-fast-properties "^2.0.0"
 
-"@trbl.io/hartmut@https://bitbucket.org/trblio/hartmut#experimental":
-  version "0.0.2"
-  resolved "https://bitbucket.org/trblio/hartmut#b10028b7c00c7cfd51418404bcb46e8c9fcceb28"
+"@trbl.io/hartmut@https://github.com/hsch/hartmutjs#experimental":
+  version "0.0.6"
+  resolved "https://github.com/hsch/hartmutjs#1cf9dc3f7c12a955c7ec454387eeaf46e0a7beca"
+  dependencies:
+    classnames "^2.2.6"
 
 abab@^1.0.3:
   version "1.0.4"
